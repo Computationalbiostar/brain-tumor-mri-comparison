@@ -1,0 +1,6 @@
+model,val_macro_f1,test_accuracy,test_macro_f1,ci_low,ci_high,tumour_type_f1,params_millions,train_minutes
+ConvNeXt-Tiny,0.9905,0.984,0.984,0.9749,0.9919,0.9853,27.8232,7.395
+ViT-Small,0.9905,0.979,0.9789,0.9679,0.9886,0.9813,21.6672,3.8843
+EfficientNet-B0,0.9914,0.977,0.9769,0.9656,0.9862,0.9786,4.0127,4.9733
+ResNet-50,0.9686,0.966,0.9658,0.9526,0.9778,0.9694,23.5162,6.308
+Small CNN (baseline),0.8828,0.86,0.8612,0.8315,0.8852,0.863,0.3899,2.9886
