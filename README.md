@@ -104,3 +104,6 @@ These limits led to **[NeuroChat](https://github.com/Computationalbiostar/neuroc
 | `results/results.csv` | Scores for all five models |
 | `results/` | Charts and example images |
 
+## License
+
+Copyright (c) 2026 Computationalbiostar. The code is released under the [MIT License](LICENSE). The MRI images shown in the notebook and in `results/` are not covered by it: they keep the licence of the [original dataset](https://www.kaggle.com/datasets/masoudnickparvar/brain-tumor-mri-dataset).
