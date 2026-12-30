@@ -8,7 +8,7 @@
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white)
 ![timm](https://img.shields.io/badge/Models-timm-6A1B9A)
 ![Kaggle](https://img.shields.io/badge/Run_on-Kaggle-20BEFF?logo=kaggle&logoColor=white)
-![Not medical advice](https://img.shields.io/badge/Research_project-not_medical_advice-B71C1C)
+
 
 [Main findings](#main-findings) · [The duplicate problem](#the-duplicate-problem) · [How it was done](#how-it-was-done) · [Results](#results) · [Limits](#limits) · [Run it](#run-it)
 
@@ -104,7 +104,3 @@ These limits led to **[NeuroChat](https://github.com/Computationalbiostar/neuroc
 | `results/results.csv` | Scores for all five models |
 | `results/` | Charts and example images |
 
-## Credits
-
-- Data: M. Nickparvar, Brain Tumor MRI Dataset, Kaggle. It combines the figshare, SARTAJ and Br35H collections
-- Pretrained models: [timm](https://github.com/huggingface/pytorch-image-models)
